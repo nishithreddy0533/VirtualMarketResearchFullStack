@@ -1,0 +1,562 @@
+/* ==============================
+   BASIC RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f8fc;
+    color: #1f2937;
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
+.navbar {
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8%;
+
+    background: white;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span {
+    color: #5b5ce2;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5b5ce2;
+}
+
+.login-btn {
+    background: #5b5ce2;
+
+    color: white !important;
+
+    padding: 11px 22px;
+
+    border-radius: 8px;
+}
+
+.login-btn:hover {
+    background: #4445c7;
+}
+
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero {
+    min-height: 620px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 70px;
+
+    padding: 80px 8%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+
+/* Small heading */
+
+.small-heading {
+    color: #5b5ce2;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Main heading */
+
+.hero h1 {
+    font-size: 58px;
+
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+
+    color: #171923;
+}
+
+.hero h1 span {
+    color: #5b5ce2;
+}
+
+
+/* Description */
+
+.description {
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: #6b7280;
+
+    max-width: 520px;
+
+    margin-bottom: 30px;
+}
+
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 25px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* Primary button */
+
+.primary-btn {
+    border: none;
+
+    background: #5b5ce2;
+
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #4445c7;
+
+    transform: translateY(-2px);
+}
+
+
+/* Secondary button */
+
+.secondary-btn {
+    border: 1px solid #5b5ce2;
+
+    background: white;
+
+    color: #5b5ce2;
+}
+
+.secondary-btn:hover {
+    background: #f0f0ff;
+
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   RESEARCH CARD
+================================ */
+
+.research-card {
+    width: 400px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Card header */
+
+.card-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+
+    font-size: 13px;
+
+    color: #555;
+}
+
+.status {
+    color: #22a06b;
+
+    font-weight: bold;
+}
+
+
+/* Card title */
+
+.research-card h3 {
+    font-size: 20px;
+
+    margin-bottom: 20px;
+
+    color: #222;
+}
+
+
+/* ==============================
+   SURVEY OPTIONS
+================================ */
+
+.option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 14px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.option:hover {
+    border-color: #5b5ce2;
+
+    transform: translateX(3px);
+}
+
+
+/* Selected option */
+
+.option.selected {
+    border: 2px solid #5b5ce2;
+
+    background: #f4f4ff;
+}
+
+
+/* A B C box */
+
+.option-image {
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eeeeff;
+
+    color: #5b5ce2;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    border-radius: 8px;
+}
+
+
+/* Option title */
+
+.option strong {
+    font-size: 15px;
+}
+
+
+/* Option description */
+
+.option p {
+    color: #777;
+
+    font-size: 13px;
+
+    margin-top: 4px;
+}
+
+
+/* ==============================
+   RESULT
+================================ */
+
+.result {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #eeeeee;
+
+    color: #666;
+}
+
+.result strong {
+    color: #5b5ce2;
+
+    font-size: 24px;
+}
+
+
+/* ==============================
+   FEATURES SECTION
+================================ */
+
+.features {
+    background: white;
+
+    text-align: center;
+
+    padding: 90px 8%;
+}
+
+.features h2 {
+    font-size: 36px;
+
+    color: #171923;
+
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #777;
+
+    font-size: 16px;
+
+    margin-bottom: 50px;
+}
+
+
+/* Feature cards container */
+
+.feature-container {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+
+/* Feature card */
+
+.feature-card {
+    width: 300px;
+
+    padding: 32px;
+
+    background: white;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 16px;
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Icons */
+
+.icon {
+    font-size: 38px;
+
+    margin-bottom: 18px;
+}
+
+
+/* Feature heading */
+
+.feature-card h3 {
+    font-size: 19px;
+
+    margin-bottom: 12px;
+}
+
+
+/* Feature description */
+
+.feature-card p {
+    color: #777;
+
+    line-height: 1.6;
+
+    font-size: 14px;
+}
+
+
+/* ==============================
+   FOOTER
+================================ */
+
+footer {
+    background: #171a2b;
+
+    color: white;
+
+    padding: 45px 8%;
+
+    text-align: center;
+}
+
+footer .logo {
+    color: white;
+
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aaa;
+
+    margin-bottom: 10px;
+}
+
+footer .copyright {
+    font-size: 13px;
+
+    margin-top: 20px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 60px;
+    }
+
+    .hero-content {
+        max-width: 700px;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .research-card {
+        width: 100%;
+
+        max-width: 400px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    nav a:not(.login-btn) {
+        display: none;
+    }
+
+    .hero {
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+    }
+
+    .features {
+        padding: 60px 5%;
+    }
+
+    .features h2 {
+        font-size: 28px;
+    }
+}
